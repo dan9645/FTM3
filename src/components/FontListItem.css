@@ -1,0 +1,72 @@
+.font-list-item {
+    padding: 12px 20px;
+    border-bottom: 1px solid #222;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+    user-select: none;
+}
+
+.font-list-item:hover {
+    background-color: #222;
+}
+
+.font-list-item.selected {
+    background-color: #2196F322;
+    border-right: 3px solid #2196F3;
+}
+
+.font-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    overflow: hidden;
+}
+
+.font-name {
+    font-size: 0.85rem;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #ccc;
+}
+
+.selected .font-name {
+    color: #fff;
+}
+
+.status-tag {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 1px 4px;
+    border-radius: 2px;
+    width: fit-content;
+}
+
+.status-tag.auto {
+    color: #888;
+    background: #333;
+}
+
+.status-tag.edited {
+    color: #4CAF50;
+    background: #1b2e1c;
+}
+
+.remove-item-btn {
+    background: none;
+    border: none;
+    color: #444;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0 5px;
+    line-height: 1;
+}
+
+.remove-item-btn:hover {
+    color: #ff5252;
+}
